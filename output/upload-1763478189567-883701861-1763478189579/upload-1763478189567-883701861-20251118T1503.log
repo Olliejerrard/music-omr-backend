@@ -1,0 +1,40 @@
+2025-11-18 15:03:12,598 ERROR [upload-1763478189567-883701861]              IOUtils.java:278  | Unmapping is not supported.
+java.lang.reflect.InaccessibleObjectException: Unable to make public jdk.internal.ref.Cleaner java.nio.DirectByteBuffer.cleaner() accessible: module java.base does not "opens java.nio" to unnamed module @233795b6
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(Unknown Source)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(Unknown Source)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(Unknown Source)
+	at java.base/java.lang.reflect.Method.checkCanSetAccessible(Unknown Source)
+	at java.base/java.lang.reflect.Method.setAccessible(Unknown Source)
+	at org.apache.pdfbox.io.IOUtils.unmapper(IOUtils.java:244)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at org.apache.pdfbox.io.IOUtils.<clinit>(IOUtils.java:69)
+	at org.apache.pdfbox.Loader.loadPDF(Loader.java:378)
+	at org.audiveris.omr.image.ImageLoading.getPdfLoader(ImageLoading.java:159)
+	at org.audiveris.omr.image.ImageLoading.getLoader(ImageLoading.java:209)
+	at org.audiveris.omr.sheet.Book.createStubs(Book.java:557)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:830)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:504)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:371)
+	at org.audiveris.omr.Main.main(Main.java:260)
+	at Audiveris.main(Audiveris.java:50)
+2025-11-18 15:03:12,632 WARN [upload-1763478189567-883701861]         ImageLoading.java:162  | Error opening pdf file /tmp/uploads/upload-1763478189567-883701861.pdf
+java.io.IOException: Error: End-of-File, expected line at offset 1625
+	at org.apache.pdfbox.pdfparser.BaseParser.readLine(BaseParser.java:1134)
+	at org.apache.pdfbox.pdfparser.COSParser.parseHeader(COSParser.java:1627)
+	at org.apache.pdfbox.pdfparser.COSParser.parsePDFHeader(COSParser.java:1598)
+	at org.apache.pdfbox.pdfparser.PDFParser.parse(PDFParser.java:157)
+	at org.apache.pdfbox.pdfparser.PDFParser.parse(PDFParser.java:136)
+	at org.apache.pdfbox.Loader.loadPDF(Loader.java:480)
+	at org.apache.pdfbox.Loader.loadPDF(Loader.java:378)
+	at org.audiveris.omr.image.ImageLoading.getPdfLoader(ImageLoading.java:159)
+	at org.audiveris.omr.image.ImageLoading.getLoader(ImageLoading.java:209)
+	at org.audiveris.omr.sheet.Book.createStubs(Book.java:557)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:830)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:504)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:371)
+	at org.audiveris.omr.Main.main(Main.java:260)
+	at Audiveris.main(Audiveris.java:50)
+2025-11-18 15:03:12,634 WARN [upload-1763478189567-883701861]         ImageLoading.java:216  | Cannot find a loader for /tmp/uploads/upload-1763478189567-883701861.pdf
+2025-11-18 15:03:13,009 INFO [upload-1763478189567-883701861]                 Book.java:2531 | Stored /book.xml
+2025-11-18 15:03:13,011 INFO [upload-1763478189567-883701861]                 Book.java:2491 | Book stored as /tmp/output/upload-1763478189567-883701861-1763478189579/upload-1763478189567-883701861.omr
+2025-11-18 15:03:13,028 INFO [upload-1763478189567-883701861]                 Book.java:545  | Created scores: []

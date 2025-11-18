@@ -1,0 +1,21 @@
+2025-11-18 15:11:11,623 INFO [upload-1763478667658-899659678]                 Book.java:562  | 1 sheet in /tmp/uploads/upload-1763478667658-899659678.png
+2025-11-18 15:11:12,205 INFO []                 Book.java:2531 | Stored /book.xml
+2025-11-18 15:11:12,206 INFO []                 Book.java:2491 | Book stored as /tmp/output/upload-1763478667658-899659678-1763478667671/upload-1763478667658-899659678.omr
+2025-11-18 15:11:12,226 INFO []                 Book.java:1933 | Book reaching PAGE on sheets:[#1]
+2025-11-18 15:11:12,230 INFO [upload-1763478667658-899659678]       StepMonitoring.java:98   | LOAD
+2025-11-18 15:11:12,301 INFO [upload-1763478667658-899659678]            SheetStub.java:1273 | Loaded image #1 800x800 from /tmp/uploads/upload-1763478667658-899659678.png
+2025-11-18 15:11:12,310 INFO [upload-1763478667658-899659678]       StepMonitoring.java:98   | BINARY
+2025-11-18 15:11:12,847 INFO [upload-1763478667658-899659678]       StepMonitoring.java:98   | SCALE
+2025-11-18 15:11:12,907 WARN [upload-1763478667658-899659678]            SheetStub.java:412  | upload-1763478667658-899659678   With a too low interline value of 6 pixels,  either this sheet contains no multi-line staves,  or the picture resolution is too low (try 300 DPI).   This interline value is NOT RELIABLE!
+2025-11-18 15:11:12,913 INFO [upload-1763478667658-899659678]                 Book.java:545  | Created scores: []
+2025-11-18 15:11:12,915 INFO [upload-1763478667658-899659678]            SheetStub.java:1191 | Sheet upload-1763478667658-899659678 flagged as invalid.
+2025-11-18 15:11:12,921 INFO [upload-1763478667658-899659678]            SheetStub.java:1410 | StepException cause detected in [LOAD, BINARY, SCALE, GRID, HEADERS, STEM_SEEDS, BEAMS, LEDGERS, HEADS, STEMS, REDUCTION, CUE_BEAMS, TEXTS, MEASURES, CHORDS, CURVES, SYMBOLS, LINKS, RHYTHMS, PAGE]
+2025-11-18 15:11:12,923 INFO [upload-1763478667658-899659678]                 Book.java:2550 | Book{upload-1763478667658-899659678} storing
+2025-11-18 15:11:13,064 INFO [upload-1763478667658-899659678]                 Book.java:2531 | Stored /book.xml
+2025-11-18 15:11:13,170 INFO [upload-1763478667658-899659678]           DataHolder.java:348  | Stored /sheet#1/BINARY.png
+2025-11-18 15:11:14,432 INFO [upload-1763478667658-899659678]                Sheet.java:1583 | Stored /sheet#1/sheet#1.xml
+2025-11-18 15:11:14,433 INFO [upload-1763478667658-899659678]                 Book.java:2491 | Book stored as /tmp/output/upload-1763478667658-899659678-1763478667671/upload-1763478667658-899659678.omr
+2025-11-18 15:11:14,458 INFO [upload-1763478667658-899659678]            SheetStub.java:1660 | Disposed sheet
+2025-11-18 15:11:14,546 INFO [upload-1763478667658-899659678]                 Book.java:2018 | End of Stub#1 memory: 10,989,336
+2025-11-18 15:11:14,550 INFO [upload-1763478667658-899659678]                 Book.java:2025 | Book processed.
+2025-11-18 15:11:14,552 INFO [upload-1763478667658-899659678]                 Book.java:599  | Could not export since transcription did not complete successfully
